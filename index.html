@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex, nofollow" />
-<title>Giu Design Studio 2.5</title>
+<title>Giu Design Studio 3.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
@@ -1083,6 +1083,40 @@ body.giu-is-editing .dragHot [data-edit-role]{cursor:text !important;}
 @media (max-width:760px){.giuHelpBody{grid-template-columns:1fr}.giuHelpNav{display:flex;overflow:auto;border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}.giuHelpNav button{white-space:nowrap;width:auto}.giuHelpGrid{grid-template-columns:1fr}.giuKeyTable td:first-child{width:auto;white-space:normal}}
 </style>
 
+
+<style id="giu-v26-roadmap-style">
+.giuRoadmapOverlay{position:fixed;inset:0;background:rgba(9,10,12,.74);backdrop-filter:blur(10px);z-index:99999;display:none;align-items:center;justify-content:center;padding:28px}
+.giuRoadmapOverlay.active{display:flex}
+.giuRoadmapModal{width:min(1120px,96vw);max-height:92vh;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:28px;background:#151413;color:#f3efe8;box-shadow:0 30px 90px rgba(0,0,0,.45);display:grid;grid-template-rows:auto 1fr}
+.giuRoadmapHeader{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:24px 28px;border-bottom:1px solid rgba(255,255,255,.1);background:linear-gradient(135deg,rgba(196,147,90,.16),rgba(255,255,255,.03))}
+.giuRoadmapHeader h2{margin:0;font-size:24px}.giuRoadmapHeader p{margin:8px 0 0;color:#bcb4a7;line-height:1.55;font-size:13px}.giuRoadmapClose{border:0;background:rgba(255,255,255,.08);color:#fff;border-radius:14px;width:40px;height:40px;font-size:24px;cursor:pointer}
+.giuRoadmapBody{overflow:auto;padding:24px 28px}.roadmapGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.roadmapCard{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);border-radius:22px;padding:18px}.roadmapCard h3{margin:0 0 10px;font-size:17px}.roadmapCard p{margin:0 0 12px;color:#bcb4a7;line-height:1.55;font-size:13px}.roadmapCard ul{margin:0;padding-left:18px;color:#e9e1d5;font-size:13px;line-height:1.65}.roadmapBadge{display:inline-flex;padding:5px 9px;border-radius:999px;background:rgba(196,147,90,.15);border:1px solid rgba(196,147,90,.25);color:#e8c99c;font-size:11px;margin-bottom:12px}.roadmapFooter{margin-top:18px;padding:16px;border:1px dashed rgba(255,255,255,.14);border-radius:18px;color:#bcb4a7;font-size:13px;line-height:1.6}.roadmapQuickActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.roadmapQuickActions button{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#f3efe8;border-radius:999px;padding:9px 12px;cursor:pointer;font-size:12px}
+.giuRoadmapLauncher{position:fixed;right:20px;bottom:86px;z-index:9999;border:1px solid rgba(255,255,255,.12);background:rgba(20,19,18,.86);color:#f3efe8;border-radius:999px;padding:10px 14px;font-size:12px;box-shadow:0 12px 35px rgba(0,0,0,.28);cursor:pointer;backdrop-filter:blur(10px)}
+@media (max-width:820px){.roadmapGrid{grid-template-columns:1fr}.giuRoadmapOverlay{padding:14px}.giuRoadmapHeader{padding:18px}.giuRoadmapBody{padding:18px}}
+</style>
+
+<style id="giu-v30-style">
+.giuV30Floating{position:fixed;right:18px;bottom:86px;z-index:9998;display:flex;flex-direction:column;gap:8px}
+.giuV30Floating button{border:1px solid rgba(255,255,255,.14);background:rgba(20,20,28,.92);color:#f5f1e8;border-radius:999px;padding:9px 12px;font-weight:800;font-size:12px;box-shadow:0 10px 28px rgba(0,0,0,.28);cursor:pointer}
+.giuV30Floating button:hover{background:#c4935a;color:#20170c}
+.giuPanel30{margin-top:12px;border:1px solid rgba(255,255,255,.10);border-radius:18px;background:rgba(255,255,255,.035);padding:14px}
+.giuPanel30 h4{margin:0 0 8px;font-size:14px}.giuPanel30 p{margin:0 0 10px;color:var(--muted);font-size:12px;line-height:1.55}
+.giuSaveStatus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.giuSaveStatus div{border:1px solid rgba(255,255,255,.08);background:rgba(0,0,0,.15);border-radius:12px;padding:10px;font-size:12px;color:var(--muted);line-height:1.45}
+.giuSaveStatus b{display:block;color:var(--text);font-size:12px;margin-bottom:4px}
+.giuPhotoGrid30{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;max-height:520px;overflow:auto;padding-right:4px}
+.giuPhotoCard30{border:1px solid rgba(255,255,255,.10);background:rgba(0,0,0,.16);border-radius:14px;padding:8px;cursor:pointer;transition:.15s ease}
+.giuPhotoCard30:hover{transform:translateY(-1px);border-color:#c4935a}.giuPhotoCard30.active{border-color:#c4935a;box-shadow:0 0 0 2px rgba(196,147,90,.18)}
+.giuPhotoThumb30{width:100%;aspect-ratio:4/5;border-radius:10px;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.giuPhotoCard30 span{display:block;margin-top:7px;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.giuHistoryBar30{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.giuHistoryBar30 .btn{padding:8px 10px;font-size:12px}
+.giuModal30{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.66);display:none;align-items:center;justify-content:center;padding:24px}
+.giuModal30.show{display:flex}.giuModalBox30{width:min(920px,96vw);max-height:86vh;overflow:auto;background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:22px;box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.giuModalHead30{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.giuModalHead30 h3{margin:0;font-size:20px}.giuModalHead30 button{border:1px solid rgba(255,255,255,.12);background:#242432;color:#fff;border-radius:12px;padding:8px 10px;cursor:pointer}
+.giuReleaseGrid30{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.giuReleaseCard30{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);border-radius:16px;padding:14px;color:var(--muted);font-size:13px;line-height:1.55}.giuReleaseCard30 b{display:block;color:var(--text);margin-bottom:6px}
+@media (max-width:1100px){.giuPhotoGrid30{grid-template-columns:repeat(2,minmax(0,1fr))}.giuReleaseGrid30{grid-template-columns:1fr}}
+</style>
+
 </head>
 <body>
 <div class="appShell">
@@ -1107,7 +1141,7 @@ body.giu-is-editing .dragHot [data-edit-role]{cursor:text !important;}
     <section id="home" class="home tool active">
       <div class="homeHero">
         <div>
-          <div class="eyebrow">Internal Draft 2.5</div>
+          <div class="eyebrow">Internal Draft 3.0</div>
           <h1>Giu의 글을<br><em>시각 결과물</em>로 바꿉니다.</h1>
           <p>
             이 통합판은 카드뉴스 작성기 2.2과 책표지 메이커 2.2를 한 화면에 묶은 첫 버전입니다.
@@ -3354,7 +3388,7 @@ coverExampleA();
   const ensureOption=(selectId,value,label)=>{ const s=$(selectId); if(!s) return; if([...s.options].some(o=>o.value===String(value))) return; const o=document.createElement('option'); o.value=String(value); o.textContent=label; s.appendChild(o); };
 
   function setVersionLabel(){
-    const draft=document.querySelector('.hero .draft'); if(draft) draft.textContent='Internal Draft 2.5';
+    const draft=document.querySelector('.hero .draft'); if(draft) draft.textContent='Internal Draft 3.0';
   }
 
   function injectPanel(kind){
@@ -4882,6 +4916,225 @@ coverExampleA();
     }
   }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addHelpEntryButtons); else addHelpEntryButtons();
+})();
+</script>
+
+
+<script id="giu-v26-roadmap-script">
+(function(){
+  const roadmapHtml = `
+    <div class="giuRoadmapOverlay" id="giuRoadmapOverlay" role="dialog" aria-modal="true" aria-label="다음 패치 계획">
+      <section class="giuRoadmapModal">
+        <header class="giuRoadmapHeader">
+          <div>
+            <h2>Giu Design Studio 다음 패치 계획</h2>
+            <p>GitHub Pages 배포 후 안정적으로 운영하기 위한 다음 작업 순서입니다. 현재 방향은 데스크탑 전용, 폴더형 assets 구조, 저장 안정성 우선입니다.</p>
+          </div>
+          <button type="button" class="giuRoadmapClose" id="giuRoadmapClose" aria-label="닫기">×</button>
+        </header>
+        <main class="giuRoadmapBody">
+          <div class="roadmapGrid">
+            <article class="roadmapCard"><span class="roadmapBadge">2.7 후보</span><h3>저장 안정화 패치</h3><p>카드/표지 PNG 저장 실패를 더 구체적으로 잡는 단계입니다.</p><ul><li>현재 카드 PNG 저장 재검증</li><li>전체 카드 ZIP 저장 재검증</li><li>표지 PNG 저장 재검증</li><li>html2canvas / JSZip 로딩 상태 표시</li><li>이미지 경로 누락 경고</li></ul></article>
+            <article class="roadmapCard"><span class="roadmapBadge">2.8 후보</span><h3>Undo / Redo 안정화</h3><p>Ctrl/⌘+Z가 실제 편집 흐름에 일관되게 반응하도록 정리합니다.</p><ul><li>텍스트 입력 후 되돌리기</li><li>드래그 이동 후 되돌리기</li><li>템플릿 변경 후 되돌리기</li><li>카드 복제/삭제 후 되돌리기</li><li>저장 직전 snapshot</li></ul></article>
+            <article class="roadmapCard"><span class="roadmapBadge">2.9 후보</span><h3>사진팩 라이브러리 UI</h3><p>사진팩을 목록 버튼이 아니라 썸네일 그리드로 고르는 단계입니다.</p><ul><li>사진팩 썸네일 그리드</li><li>카테고리 필터</li><li>사진팩 검색</li><li>카드 적용 / 표지 적용 / 배경만 적용</li><li>즐겨찾기</li></ul></article>
+            <article class="roadmapCard"><span class="roadmapBadge">3.0 후보</span><h3>Desktop Studio 정리판</h3><p>지금까지 붙인 기능을 정리하고 GitHub 배포 안정본으로 다듬습니다.</p><ul><li>중복 스크립트 정리</li><li>도움말 최신화</li><li>사용하지 않는 템플릿 제거</li><li>README / 체크리스트 고도화</li><li>최종 안정본 패키징</li></ul></article>
+          </div>
+          <div class="roadmapFooter">
+            <b>추천 순서:</b> 2.7 저장 안정화 → 2.8 Undo/Redo 안정화 → 2.9 사진팩 라이브러리 UI → 3.0 Desktop Studio 정리판.<br>
+            자세한 문서 파일은 저장소의 <code>NEXT_PATCH_PLAN.md</code>, <code>MAINTENANCE.md</code>, <code>TEST_CHECKLIST.md</code>에 포함되어 있습니다.
+            <div class="roadmapQuickActions"><button type="button" data-roadmap-close>닫기</button><button type="button" data-open-help>도움말 열기</button></div>
+          </div>
+        </main>
+      </section>
+    </div>`;
+  function ensureRoadmap(){
+    if(!document.getElementById('giuRoadmapOverlay')) document.body.insertAdjacentHTML('beforeend', roadmapHtml);
+    if(!document.getElementById('giuRoadmapLauncher')){
+      const btn=document.createElement('button'); btn.id='giuRoadmapLauncher'; btn.className='giuRoadmapLauncher'; btn.type='button'; btn.textContent='로드맵'; document.body.appendChild(btn);
+      btn.addEventListener('click', openRoadmap);
+    }
+    document.getElementById('giuRoadmapClose')?.addEventListener('click', closeRoadmap);
+    document.querySelectorAll('[data-roadmap-close]').forEach(b=>b.addEventListener('click', closeRoadmap));
+    document.querySelectorAll('[data-open-help]').forEach(b=>b.addEventListener('click', ()=>{ closeRoadmap(); if(typeof openFullHelp==='function') openFullHelp(); }));
+    document.getElementById('giuRoadmapOverlay')?.addEventListener('click', e=>{ if(e.target.id==='giuRoadmapOverlay') closeRoadmap(); });
+  }
+  function openRoadmap(){ ensureRoadmap(); document.getElementById('giuRoadmapOverlay').classList.add('active'); }
+  function closeRoadmap(){ document.getElementById('giuRoadmapOverlay')?.classList.remove('active'); }
+  window.openGiuRoadmap = openRoadmap;
+  document.addEventListener('keydown', e=>{
+    const cmd=e.ctrlKey||e.metaKey;
+    if(cmd && e.shiftKey && e.key.toLowerCase()==='r'){ e.preventDefault(); openRoadmap(); }
+    if(e.key==='Escape') closeRoadmap();
+  });
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', ensureRoadmap); else ensureRoadmap();
+})();
+</script>
+
+<script id="giu-v30-desktop-final">
+(function(){
+  const $ = id => document.getElementById(id);
+  const BACKGROUNDS_30 = [
+    {key:'cover-bible-history', label:'Bible History', url:'assets/backgrounds/cover-bible-history.jpg'},
+    {key:'cultured-paper', label:'Cultured Paper', url:'assets/backgrounds/cultured-paper.jpg'},
+    {key:'library-light', label:'Library Light', url:'assets/backgrounds/library-light.jpg'},
+    {key:'nature-dawn', label:'Dawn', url:'assets/backgrounds/nature-dawn.jpg'},
+    {key:'nature-field', label:'Field', url:'assets/backgrounds/nature-field.jpg'},
+    {key:'nature-forest', label:'Forest', url:'assets/backgrounds/nature-forest.jpg'},
+    {key:'nature-garden', label:'Garden', url:'assets/backgrounds/nature-garden.jpg'},
+    {key:'nature-lake', label:'Lake', url:'assets/backgrounds/nature-lake.jpg'},
+    {key:'nature-mist', label:'Mist', url:'assets/backgrounds/nature-mist.jpg'},
+    {key:'nature-stone', label:'Stone', url:'assets/backgrounds/nature-stone.jpg'},
+    {key:'nature-sunset', label:'Sunset', url:'assets/backgrounds/nature-sunset.jpg'},
+    {key:'nature-window', label:'Window', url:'assets/backgrounds/nature-window.jpg'},
+    {key:'photo-botanical-shadow', label:'Botanical Shadow', url:'assets/backgrounds/photo-botanical-shadow.jpg'},
+    {key:'photo-cloister-courtyard', label:'Cloister Courtyard', url:'assets/backgrounds/photo-cloister-courtyard.jpg'},
+    {key:'photo-coastal-seascape', label:'Coastal Seascape', url:'assets/backgrounds/photo-coastal-seascape.jpg'},
+    {key:'photo-desert-dunes', label:'Desert Dunes', url:'assets/backgrounds/photo-desert-dunes.jpg'},
+    {key:'photo-misty-mountain', label:'Misty Mountain', url:'assets/backgrounds/photo-misty-mountain.jpg'},
+    {key:'photo-misty-riverbank', label:'Misty Riverbank', url:'assets/backgrounds/photo-misty-riverbank.jpg'},
+    {key:'photo-rainy-city', label:'Rainy City', url:'assets/backgrounds/photo-rainy-city.jpg'},
+    {key:'photo-sunlit-greenhouse', label:'Sunlit Greenhouse', url:'assets/backgrounds/photo-sunlit-greenhouse.jpg'},
+    {key:'photo-vintage-study', label:'Vintage Study', url:'assets/backgrounds/photo-vintage-study.jpg'},
+    {key:'photo-winter-window', label:'Winter Window', url:'assets/backgrounds/photo-winter-window.jpg'},
+    {key:'refined-light', label:'Refined Light', url:'assets/backgrounds/refined-light.jpg'}
+  ];
+  const state30 = {history:[], future:[], last:'', busy:false, max:80};
+  function activeTool(){return document.querySelector('.tool.active')?.id || 'cardnews';}
+  function toast30(msg){
+    let t=$('giuV30Toast');
+    if(!t){t=document.createElement('div');t.id='giuV30Toast';t.style.cssText='position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:10001;background:#c4935a;color:#20170c;font-weight:800;padding:10px 14px;border-radius:999px;box-shadow:0 14px 36px rgba(0,0,0,.35);opacity:0;transition:.18s';document.body.appendChild(t);}
+    t.textContent=msg;t.style.opacity='1';clearTimeout(t._timer);t._timer=setTimeout(()=>t.style.opacity='0',1800);
+  }
+  function ensureStage(){let s=$('exportStage');if(!s){s=document.createElement('div');s.id='exportStage';s.style.cssText='position:fixed;left:-99999px;top:0;width:auto;height:auto;pointer-events:none';document.body.appendChild(s);}return s;}
+  function safeName(v, fallback){return (v||fallback).replace(/\s+/g,'_').replace(/[^\w가-힣_-]/g,'') || fallback;}
+  function cardBase(){return safeName($('cardSeries')?.value,'giu_cards');}
+  function coverBase(){return safeName($('coverTitle')?.value,'giu_cover');}
+  function cardDims(){const r=(typeof cardState!=='undefined'&&cardState.ratio)||$('cardRatioSelect')?.value||'4x5'; if(r==='1x1')return{w:1080,h:1080}; if(r==='9x16')return{w:1080,h:1920}; if(r==='16x9')return{w:1600,h:900}; if(r==='wide')return{w:1200,h:630}; return{w:1080,h:1350};}
+  function coverWidth(){const r=(typeof coverState!=='undefined'&&coverState.ratio)||$('coverRatioSelect')?.value||'portrait'; if(r==='trade')return 1414; if(r==='square')return 1600; if(r==='wide')return 1600; return 1600;}
+  async function waitForAssets(node){
+    if(document.fonts?.ready){try{await document.fonts.ready;}catch(e){}}
+    const imgs=[...node.querySelectorAll('img')];
+    await Promise.all(imgs.map(img=>img.complete?Promise.resolve():new Promise(res=>{img.onload=img.onerror=res;setTimeout(res,1600);})));
+    await new Promise(res=>requestAnimationFrame(()=>requestAnimationFrame(res)));
+  }
+  function downloadUrl(url,name){const a=document.createElement('a');a.href=url;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),250);}
+  function downloadBlob(blob,name){const url=URL.createObjectURL(blob);downloadUrl(url,name);setTimeout(()=>URL.revokeObjectURL(url),1500);}
+  function preflight(){
+    const issues=[];
+    if(typeof html2canvas==='undefined')issues.push('html2canvas 미로드');
+    if(activeTool()==='cardnews' && (typeof cardState==='undefined'||!cardState.cards?.length))issues.push('카드 없음');
+    if(!document.querySelector('link[href*="fonts"]') && !document.fonts) issues.push('폰트 확인 불가');
+    return issues;
+  }
+  async function renderNodeToPng(node, scale=1.45){
+    if(typeof html2canvas==='undefined') throw new Error('html2canvas가 로드되지 않았습니다. GitHub Pages의 https 주소에서 다시 열어보세요.');
+    await waitForAssets(node);
+    const canvas=await html2canvas(node,{backgroundColor:null,scale,useCORS:true,allowTaint:true,logging:false,imageTimeout:3000});
+    return canvas.toDataURL('image/png');
+  }
+  async function saveCurrentCard30(){
+    try{
+      if(typeof cardState==='undefined'||!cardState.cards?.length) return alert('먼저 카드를 생성하세요.');
+      const stage=ensureStage(); const i=cardState.selected||0; stage.innerHTML=renderCardMarkup(cardState.cards[i],i,cardState.cards.length);
+      const node=stage.firstElementChild; node.style.width=cardDims().w+'px'; node.style.maxWidth='none';
+      if(typeof applyDecorVisibilityToNode==='function') applyDecorVisibilityToNode(node,'card');
+      const url=await renderNodeToPng(node,1.45); downloadUrl(url,`${cardBase()}_${String(i+1).padStart(2,'0')}.png`); toast30('현재 카드 PNG 저장');
+    }catch(e){console.error(e);alert('현재 카드 저장 실패: '+(e.message||e));}
+  }
+  async function saveAllCards30(){
+    try{
+      if(typeof cardState==='undefined'||!cardState.cards?.length) return alert('먼저 카드를 생성하세요.');
+      if(typeof JSZip==='undefined'){await saveCurrentCard30(); return alert('JSZip이 로드되지 않아 현재 카드만 저장했습니다.');}
+      const zip=new JSZip(); const stage=ensureStage();
+      for(let i=0;i<cardState.cards.length;i++){
+        stage.innerHTML=renderCardMarkup(cardState.cards[i],i,cardState.cards.length);
+        const node=stage.firstElementChild; node.style.width=cardDims().w+'px'; node.style.maxWidth='none';
+        if(typeof applyDecorVisibilityToNode==='function') applyDecorVisibilityToNode(node,'card');
+        const url=await renderNodeToPng(node,1.32);
+        zip.file(`${cardBase()}_${String(i+1).padStart(2,'0')}.png`,url.split(',')[1],{base64:true});
+      }
+      const blob=await zip.generateAsync({type:'blob'}); downloadBlob(blob,`${cardBase()}_cards.zip`); toast30('전체 카드 ZIP 저장');
+    }catch(e){console.error(e);alert('전체 카드 저장 실패: '+(e.message||e));}
+  }
+  async function saveCover30(){
+    try{
+      const stage=ensureStage(); stage.innerHTML=renderCoverMarkup(); const node=stage.firstElementChild; node.style.width=coverWidth()+'px'; node.style.maxWidth='none';
+      if(typeof applyDecorVisibilityToNode==='function') applyDecorVisibilityToNode(node,'cover');
+      const url=await renderNodeToPng(node,1.32); downloadUrl(url,`${coverBase()}_${(typeof coverState!=='undefined'?coverState.template:'cover')}.png`); toast30('표지 PNG 저장');
+    }catch(e){console.error(e);alert('표지 저장 실패: '+(e.message||e));}
+  }
+  function connectSaveButtons(){
+    const pairs=[['cardDownloadCurrentBtn',saveCurrentCard30],['cardDownloadAllBtn',saveAllCards30],['coverDownloadBtn',saveCover30]];
+    for(const [id,fn] of pairs){const el=$(id); if(el&&!el.dataset.v30save){el.dataset.v30save='1';el.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();fn();},true);}}
+    const cur=$('giuExportCurrent'); if(cur&&!cur.dataset.v30save){cur.dataset.v30save='1';cur.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();activeTool()==='cover'?saveCover30():saveCurrentCard30();},true);}
+    const all=$('giuExportAll'); if(all&&!all.dataset.v30save){all.dataset.v30save='1';all.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();activeTool()==='cover'?saveCover30():saveAllCards30();},true);}
+  }
+  // Undo/Redo 2.8
+  function snapshot(){
+    const inputs=Object.fromEntries([...document.querySelectorAll('input,textarea,select')].filter(el=>el.id&&el.type!=='file').map(el=>[el.id,el.type==='checkbox'?el.checked:el.value]));
+    return JSON.stringify({cardState:typeof cardState!=='undefined'?cardState:null,coverState:typeof coverState!=='undefined'?coverState:null,inputs});
+  }
+  function restore(raw){
+    const data=JSON.parse(raw); state30.busy=true;
+    try{
+      Object.entries(data.inputs||{}).forEach(([id,val])=>{const el=$(id); if(!el)return; if(el.type==='checkbox')el.checked=!!val; else el.value=val;});
+      if(data.cardState&&typeof cardState!=='undefined') Object.assign(cardState,data.cardState);
+      if(data.coverState&&typeof coverState!=='undefined') Object.assign(coverState,data.coverState);
+      if(typeof renderCardAll==='function')renderCardAll(); if(typeof renderCoverAll==='function')renderCoverAll(); updateHistoryLabels();
+    }finally{setTimeout(()=>state30.busy=false,0);}
+  }
+  function commit(label='작업'){
+    if(state30.busy)return; const s=snapshot(); if(!state30.last){state30.last=s;updateHistoryLabels();return;} if(s===state30.last)return;
+    state30.history.push(state30.last); if(state30.history.length>state30.max)state30.history.shift(); state30.last=s; state30.future=[]; updateHistoryLabels();
+  }
+  function undo30(){if(!state30.history.length)return toast30('되돌릴 작업 없음'); const cur=snapshot(); const prev=state30.history.pop(); state30.future.push(cur); state30.last=prev; restore(prev); toast30('되돌리기');}
+  function redo30(){if(!state30.future.length)return toast30('다시 실행할 작업 없음'); const cur=snapshot(); const next=state30.future.pop(); state30.history.push(cur); state30.last=next; restore(next); toast30('다시 실행');}
+  let ht=null; function scheduleCommit(){clearTimeout(ht);ht=setTimeout(()=>commit(),240);}
+  function updateHistoryLabels(){const u=$('giuUndoCount30'); if(u)u.textContent=String(state30.history.length); const r=$('giuRedoCount30'); if(r)r.textContent=String(state30.future.length);}
+  function isTextFocus(){const a=document.activeElement; return !!(a&&(a.matches?.('input,textarea,[contenteditable="true"],[contenteditable="plaintext-only"]')));}
+  function bindHistory(){
+    document.addEventListener('input',e=>{if(e.target?.type!=='file')scheduleCommit();},true);
+    document.addEventListener('change',e=>{if(e.target?.type!=='file')scheduleCommit();},true);
+    document.addEventListener('click',e=>{if(e.target?.closest?.('button,.templateItem,.cardRow,.thumb,.giuPhotoCard30'))setTimeout(()=>commit(),80);},true);
+    document.addEventListener('keydown',e=>{const mod=e.ctrlKey||e.metaKey;if(!mod)return;const k=e.key.toLowerCase();if(k==='z'&&!isTextFocus()){e.preventDefault();e.stopPropagation();e.shiftKey?redo30():undo30();}else if(k==='y'&&!isTextFocus()){e.preventDefault();e.stopPropagation();redo30();}},true);
+  }
+  // Photo Library 2.9
+  function setBg(kind,key){
+    const sel=$(kind==='card'?'cardBgPreset':'coverBgPreset'); if(sel){ if(![...sel.options].some(o=>o.value===key)){const o=document.createElement('option');o.value=key;o.textContent=key;sel.appendChild(o);} sel.value=key; }
+    if(kind==='card'&&typeof renderCardAll==='function')renderCardAll(); if(kind==='cover'&&typeof renderCoverAll==='function')renderCoverAll(); commit('배경 변경');
+  }
+  function makePhotoGrid(kind){
+    return `<div class="giuPanel30" id="giu${kind}PhotoLibrary30"><h4>${kind==='card'?'카드뉴스':'표지'} 사진팩 라이브러리</h4><p>썸네일을 눌러 배경을 바로 적용합니다. 이미지는 assets/backgrounds/에서 불러옵니다.</p><div class="giuPhotoGrid30">${BACKGROUNDS_30.map(bg=>`<button type="button" class="giuPhotoCard30" data-kind="${kind}" data-bg="${bg.key}"><div class="giuPhotoThumb30" style="background-image:url('${bg.url}')"></div><span>${bg.label}</span></button>`).join('')}</div></div>`;
+  }
+  function injectPhotoLibraries(){
+    const cardAnchor=$('photoPack23Panel')||$('cardPlatformPanel')||$('cardBgPreset')?.closest('.group');
+    if(cardAnchor&&!$('giucardPhotoLibrary30')) cardAnchor.insertAdjacentHTML('afterend',makePhotoGrid('card'));
+    const coverAnchor=$('photoPack23CoverPanel')||$('coverPlatformPanel')||$('coverBgPreset')?.closest('.group');
+    if(coverAnchor&&!$('giucoverPhotoLibrary30')) coverAnchor.insertAdjacentHTML('afterend',makePhotoGrid('cover'));
+    document.querySelectorAll('.giuPhotoCard30').forEach(btn=>{if(btn.dataset.bound30)return;btn.dataset.bound30='1';btn.addEventListener('click',()=>{setBg(btn.dataset.kind,btn.dataset.bg);document.querySelectorAll(`.giuPhotoCard30[data-kind="${btn.dataset.kind}"]`).forEach(x=>x.classList.toggle('active',x.dataset.bg===btn.dataset.bg));});});
+  }
+  // Desktop Studio 3.0 UI
+  function injectPanels(){
+    if(!$('giuV30Floating')){
+      const f=document.createElement('div');f.id='giuV30Floating';f.className='giuV30Floating';f.innerHTML='<button id="giuV30SaveCheck">저장 진단</button><button id="giuV30Undo">Undo <span id="giuUndoCount30">0</span></button><button id="giuV30Redo">Redo <span id="giuRedoCount30">0</span></button><button id="giuV30Release">3.0 노트</button>';document.body.appendChild(f);
+      $('giuV30SaveCheck').onclick=()=>{const issues=preflight();alert(issues.length?('저장 점검:\n- '+issues.join('\n- ')):'저장 점검 통과: PNG 저장 라이브러리와 현재 작업 상태가 정상입니다.');};
+      $('giuV30Undo').onclick=undo30; $('giuV30Redo').onclick=redo30; $('giuV30Release').onclick=showRelease;
+    }
+    const cardSaveAnchor=$('cardDownloadCurrentBtn')?.closest('.group');
+    if(cardSaveAnchor&&!$('giuCardSavePanel30')) cardSaveAnchor.insertAdjacentHTML('beforeend','<div class="giuPanel30" id="giuCardSavePanel30"><h4>저장 안정화 2.7</h4><p>PNG 저장 전 폰트와 이미지 로딩을 기다린 뒤 내보냅니다.</p><div class="giuSaveStatus"><div><b>현재 카드</b>한 장 PNG 저장</div><div><b>전체 카드</b>ZIP 저장, 실패 시 현재 카드 저장으로 fallback</div></div></div>');
+    const cardEditAnchor=$('cardOffsetX')?.closest('.group');
+    if(cardEditAnchor&&!$('giuHistoryPanel30')) cardEditAnchor.insertAdjacentHTML('beforeend','<div class="giuPanel30" id="giuHistoryPanel30"><h4>Undo/Redo 2.8</h4><p>Ctrl/⌘+Z, Ctrl/⌘+Shift+Z, Ctrl/⌘+Y를 지원합니다. 텍스트 입력 중에는 브라우저 기본 되돌리기를 우선합니다.</p><div class="giuHistoryBar30"><button class="btn" type="button" id="giuHistoryUndoBtn30">되돌리기</button><button class="btn" type="button" id="giuHistoryRedoBtn30">다시 실행</button><button class="btn" type="button" id="giuHistoryCommitBtn30">현재 상태 저장점</button></div></div>');
+    $('giuHistoryUndoBtn30')?.addEventListener('click',undo30); $('giuHistoryRedoBtn30')?.addEventListener('click',redo30); $('giuHistoryCommitBtn30')?.addEventListener('click',()=>{commit('수동 저장점');toast30('현재 상태를 저장점으로 기록했습니다.');});
+  }
+  function showRelease(){
+    let m=$('giuReleaseModal30'); if(!m){m=document.createElement('div');m.id='giuReleaseModal30';m.className='giuModal30';m.innerHTML='<div class="giuModalBox30"><div class="giuModalHead30"><h3>Giu Design Studio 3.0</h3><button id="giuReleaseClose30">닫기</button></div><div class="giuReleaseGrid30"><article class="giuReleaseCard30"><b>2.7 저장 안정화</b>PNG 저장 전 폰트/이미지 로딩 대기, 실패 안내, ZIP fallback을 강화했습니다.</article><article class="giuReleaseCard30"><b>2.8 Undo/Redo</b>상태 히스토리, 되돌리기/다시 실행, 수동 저장점 버튼을 추가했습니다.</article><article class="giuReleaseCard30"><b>2.9 사진팩 라이브러리</b>assets/backgrounds 이미지 전체를 썸네일 그리드로 선택할 수 있습니다.</article><article class="giuReleaseCard30"><b>3.0 Desktop Studio</b>데스크탑 전용 최종 정리판입니다. GitHub Pages 업로드 구조를 유지합니다.</article></div></div>';document.body.appendChild(m);$('giuReleaseClose30').onclick=()=>m.classList.remove('show');m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('show');});} m.classList.add('show');
+  }
+  function boot(){
+    connectSaveButtons(); bindHistory(); injectPanels(); injectPhotoLibraries(); setTimeout(()=>{state30.last=snapshot();updateHistoryLabels();},500);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+  setInterval(()=>{connectSaveButtons();injectPhotoLibraries();},1500);
+  window.GiuStudio30={saveCurrentCard:saveCurrentCard30,saveAllCards:saveAllCards30,saveCover:saveCover30,undo:undo30,redo:redo30,backgrounds:BACKGROUNDS_30};
 })();
 </script>
 
